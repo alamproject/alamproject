@@ -1,0 +1,6 @@
+{
+  "name": "@LAM Project",
+  "description": "Aplikasi Generator Alamat Lengkap & Realistis Indonesia dengan detail RT/RW, Kode Pos, Peta, Label Pengiriman, dan Mode Overlay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
